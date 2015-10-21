@@ -4,4 +4,6 @@ Welcome to the 1DV608-Project wiki!
 
 [Use cases](UseCases)
 
+[Supplementary Specification](SupplementarySpecification)
+
 [Test cases](TestCases)
