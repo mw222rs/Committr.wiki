@@ -12,7 +12,7 @@ List of use cases for Committr.
 
 ## Alternate scenarios
 * 5a. User enters incorrect credentials
-  * User is sent back to first page and the system shows error message.
+  1. User is sent back to first page and the system shows error message.
 
 # UC2 List all repositories
 
