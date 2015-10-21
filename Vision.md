@@ -6,6 +6,7 @@ From my own experiences commit messages are often written in an exhausted daze a
 
 This is where Committr comes in! Committr gives the user a chance to:
 * Give a more "fully dressed" account on what the commit actually changed in the code
+* Write a memo on what to continue with during the next coding session
 * Reflect on how the user felt writing the code
 * Report cups of coffee consumed
 * Share stupid GIFs
