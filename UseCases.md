@@ -16,6 +16,32 @@ List of use cases for Committr.
 
 # UC2 List all repositories
 
-# UC3 List all commits in repositorie
+## Preconditions
+
+User is logged in (UC1).
+
+## Main scenario
+
+1. User presses button "List all repositories"
+2. System shows a list with all of the users repositories
+
+# UC3 List all commits in repository
+
+## Preconditions
+
+User is logged in (UC1) and has chosen to list all repositories (UC2).
+
+## Main scenario
+1. User selects which repository he/she want to select
+2. System lists all commits from in that repository.
+
 
 # UC4 Select commit to base post on
+
+## Preconditions
+
+User is logged in (UC1), has chosen a repository from the repository list and chosen to list all commits (UC2&3).
+
+## Main scenario
+1. User selects which commit to base post on
+2. System shows form for writing new post
