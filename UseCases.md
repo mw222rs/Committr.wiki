@@ -4,9 +4,15 @@ List of use cases for Committr.
 
 ## Main scenario
 1. Starts when a user wants to authenticate
-1. System presents a button with text "Login using GitHub".
-1. User presses the button.
-1. System shows a pop-up window where the user can enter his GitHub credentials and login.
+2. System presents a button with text "Login using GitHub".
+3. User presses the button.
+4. System shows a pop-up window where the user can enter his GitHub credentials and login.
+5. User enters correct GitHub credentials.
+6. The system logs in the user and shows a success message 
+
+## Alternate scenarios
+* 5a. User enters incorrect credentials
+  * User is sent back to first page and the system shows error message.
 
 # UC2 List all repositories
 
