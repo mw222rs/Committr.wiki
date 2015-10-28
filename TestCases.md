@@ -48,3 +48,68 @@ When user want to see list of repository commits.
 
 ***
 
+##Test case 3.1, User selects commit to base post on
+
+When user wants to write a post.
+
+### Input:
+* User is logged in, has at least one public repository and has selected a repository to show commits of (TC1.1, TC1.2, TC2.1, TC2.2).
+* User selects a commit to base new post on.
+
+### Output:
+* User is presented with form to create new post.
+
+***
+
+##Test case 3.2.1, New post without Title or Content
+
+When user wants to save new post.
+
+### Input:
+* User is at form to create new post (TC3.1).
+* User leaves both title and content input fields empty.
+
+### Output: 
+* Nothing is saved, user is presented with message: "Please enter a title and some content to save new post.".
+
+***
+
+
+##Test case 3.2.2, New post without Title
+
+When user wants to save new post.
+
+### Input:
+* User is at form to create new post (TC3.1).
+* User leaves title input field empty.
+
+### Output: 
+* Nothing is saved, user is presented with message: "Please enter a title to save new post.".
+* Content textarea retains its value.
+
+***
+
+##Test case 3.2.3, New post without Content
+
+When user wants to save new post.
+
+### Input:
+* User is at form to create new post (TC3.1).
+* User leaves title content input field empty.
+
+### Output: 
+* Nothing is saved, user is presented with message: "Please enter some content to save new post.".
+* Content textarea retains its value.
+
+***
+
+##Test case 3.3, Successful saving of new post
+
+When user wants to save new post.
+
+### Input:
+* User is at form to create new post (TC3.1).
+* User writes something into both title and content input fields.
+
+### Output: 
+* Post is saved, user is redirected to start page and shown message: "Post successfully saved.".
